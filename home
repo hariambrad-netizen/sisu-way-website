@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 1. Improved SEO Title -->
+    <title>Sisu Way | Honest Immigration Guidance & Tailored Review Services</title> 
+    <!-- 2. New SEO Meta Description for CTR -->
+    <meta name="description" content="Start your immigration journey with Sisu Way. Get honest, transparent, and tailored guidance for Australia, Canada, UK, and more. Avoid fraud with our expert preliminary review.">
+    <!-- Use Tailwind CSS for rapid styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- D3.js script removed -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3ClinearGradient id='swGradientS' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236366F1'/%3E%3Cstop offset='100%25' stop-color='%23A855F7'/%3E%3C/linearGradient%3E%3ClinearGradient id='swGradientW' x1='0%25' y1='100%25' x2='100%25' y2='0%25'%3E%3Cstop offset='0%25' stop-color='%2334D399'/%3E%3Cstop offset='100%25' stop-color='%2310B981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M10 20 Q15 10 30 15 S35 30 25 35 Q15 30 10 20' stroke='url(%23swGradientS)' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Cpath d='M30 20 Q25 30 10 25 S5 10 15 5 Q25 10 30 20' stroke='url(%23swGradientW)' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" type="image/svg+xml">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Raleway:wght@700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #000000;
+        }
+        
+        main {
+            background-color: #f3f4f6;
+        }
+        
+        :root {
+            --text-primary: #6366F1;
+            --text-secondary: #10B981;
+        }
+        
+        .font-raleway {
+            font-family: 'Raleway', sans-serif;
+        }
+        
+        .left-align-text {
+            text-align: left;
+        }
+        
+        h1, h2, h3 {
+            text-align: left;
+        }
+        
+        .glass-effect {
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .scroll-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .scroll-to-top.visible {
+            opacity: 1;
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-2px);
+        }
+
+        select {
+            appearance: none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22 viewBox%3D%220 0 20 20%22 fill%3D%22%234A5568%22%3E%3Cpath fill-rule%3D%22evenodd%22 d%3D%22M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z%22 clip-rule%3D%22evenodd%22%2F%3E%3C%2Fsvg%3E');
+            background-repeat: no-repeat;
+            background-position: right 0.75rem center;
+            background-size: 1.5em 1.5em;
+            padding-right: 2.5rem;
+        }
+        select:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.5);
+        }
+        
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+        }
+        .modal-content {
+            background-color: #fff;
+            padding: 2rem;
+            border-radius: 1rem;
+            max-width: 90%;
+            width: 500px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        .section-icon {
+            display: inline-block;
+            margin-right: 0.75rem;
+            vertical-align: middle;
+        }
+        
+        @keyframes fade-in-up {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-in {
+            animation: fade-in-up 0.6s ease-out forwards;
+        }
+
+        .progress-bar-container {
+            width: 100%;
+            background-color: #e5e7eb;
+            border-radius: 9999px;
+            height: 0.75rem;
+            overflow: hidden;
+            margin-bottom: 1.5rem;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background-color: var(--text-primary);
+            width: 0%;
+            transition: width 0.3s ease-in-out;
+            border-radius: 9999px;
+        }
+
+        .form-step-heading.active {
+            color: var(--text-primary);
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        /* D3 Chart Styling was removed */
+        
+    </style>
+
+    <!-- SCHEMA MARKUP (FAQPage) for Rich Results -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why pay for guidance available for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The fee secures our first-hand experience and a critical \"third eye\". We validate your information and identify crucial gaps often missed by self-guided applicants, protecting you from financial loss and costly visa application mistakes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who performs the review, and what are their qualifications?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All reviews are personally handled by the Sisu Way founder, who is a successful immigrant. The guidance is based on extensive first-hand experience navigating the often deceptive consulting landscape and successful personal visa applications, ensuring pragmatic and reliable advice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the purpose of the review fee?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The fee ensures that all inquiries are genuine and allows us to dedicate our full attention to clients who are ready to begin their journey. It helps us avoid time-consuming, non-serious requests and provides you with an initial, detailed assessment of your case."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are all fees non-refundable?*",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, all fees are non-refundable. This policy is in place to ensure we can focus our resources and time on providing a professional and thorough review for every client who submits a genuine inquiry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long will my review take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our Standard Review has a response time of 48-96 hours. For an additional fee, you can select the Expedited Review to guarantee a response within 48 hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get a response?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All communication will be handled through email. After you submit your form and make a payment, we will respond with a preliminary review of your case within the timeframe of your chosen service (Standard or Expedited)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens after I receive my preliminary review?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your review will provide specific insights and recommendations for your next steps. While we do not handle complex legal filings or full visa applications, we offer clear direction to reliable resources and ensure you avoid common pitfalls when engaging professional legal services."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the \"Unique ID\" and how do I use it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Unique ID is a reference generated by your form submission. You should include this ID in the payment notes on your UPI app. This helps us cross-verify your payment with your inquiry, ensuring a seamless experience."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="min-h-screen flex flex-col items-center">
+
+    <!-- Thank you modal -->
+    <div id="success-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h2 class="text-3xl font-bold mb-4 text-black text-center" id="modal-title">Thank You!</h2>
+            <p class="text-lg text-black mb-6" id="modal-message">Your inquiry has been successfully submitted. We will get back to you shortly.</p>
+            <div id="submission-summary" class="bg-gray-100 p-4 rounded-lg mb-6 text-black left-align-text hidden">
+                <p><strong>Your Unique ID:</strong> <span id="summary-unique-id"></span></p>
+                <p><strong>Service Type:</strong> <span id="summary-service-type"></span></p>
+                <p><strong>Review Fee:</strong> <span id="summary-fee"></span></p>
+            </div>
+            <p class="text-sm text-gray-600 mb-6" id="modal-upi-message">
+                Please use your <strong>Unique ID</strong> as a reference in the notes when making your UPI payment to `sisuway@axl`.
+            </p>
+            <button id="close-modal-btn" class="px-6 py-3 bg-black text-white rounded-full hover-lift">Close</button>
+        </div>
+    </div>
+
+    <header class="w-full bg-white text-black shadow-xl p-6 fixed top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-3">
+                <svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" class="transition-transform duration-200 transform hover:scale-110">
+                    <defs>
+                        <linearGradient id="swGradientS" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#6366F1" />
+                            <stop offset="100%" stop-color="#A855F7" />
+                        </linearGradient>
+                        <linearGradient id="swGradientW" x1="0%" y1="100%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#34D399" />
+                            <stop offset="100%" stop-color="#10B981" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M10 20 Q15 10 30 15 S35 30 25 35 Q15 30 10 20" stroke="url(#swGradientS)" stroke-width="4" fill="none" stroke-linecap="round"/>
+                    <path d="M30 20 Q25 30 10 25 S5 10 15 5 Q25 10 30 20" stroke="url(#swGradientW)" stroke-width="4" fill="none" stroke-linecap="round"/>
+                </svg>
+                <h1 class="text-2xl">
+                    <span class="text-xl font-bold font-raleway transition-colors duration-200">
+                        <span style="color:var(--text-primary);">SISU</span><span style="color:var(--text-secondary);"> WAY</span>
+                    </span>
+                </h1>
+            </a>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-8 flex-grow pt-24">
+        <section class="glass-effect rounded-2xl p-8 md:p-12 mb-12 opacity-0 transform translate-y-5">
+            <!-- 3. Changed main title to h1 for SEO -->
+            <h1 class="text-5xl font-extrabold text-black mb-4 text-left">Start Your Journey with a Tailored Review</h1>
+            <p class="text-lg text-black mb-6 leading-relaxed left-align-text">Empowering your journey with honest immigration guidance.</p>
+            <div class="flex flex-col md:flex-row gap-4">
+                <!-- Anchor Text Optimization for SEO -->
+                <a href="#contact-form-section" class="w-full md:w-auto text-center px-6 py-3 text-lg bg-black text-white font-semibold rounded-full shadow-lg hover:opacity-80 transition-opacity transform hover-lift">Get Your Immigration Review</a>
+            </div>
+        </section>
+
+        <!-- Our Story Section (MOVED TO #1) - Build Trust -->
+        <section class="glass-effect rounded-2xl p-8 md:p-12 mb-12 opacity-0 transform translate-y-5">
+            <h2 id="our-story" class="text-4xl font-bold text-black mb-4 flex items-center">
+                <svg class="section-icon w-8 h-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--text-primary)">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12h2.5a1.5 1.5 0 010 3h-2.5a1.5 1.5 0 010-3zM12 2.25v2.5a1.5 1.5 0 000 3v-2.5a1.5 1.5 0 000-3zM21.75 12h-2.5a1.5 1.5 0 010-3h2.5a1.5 1.5 0 010 3zM12 21.75v-2.5a1.5 1.5 0 000-3v2.5a1.5 1.5 0 000 3zM4.5 9.75l1.5 1.5-1.5 1.5M19.5 9.75l-1.5 1.5 1.5 1.5M12 12a1.5 1.5 0 100-3 1.5 1.5 0 000 3zM9.75 4.5l1.5 1.5 1.5-1.5M9.75 19.5l1.5-1.5 1.5 1.5"/>
+                </svg>
+                <span>Our Story</span>
+            </h2>
+            <p class="text-black leading-relaxed left-align-text">
+                I launched Sisu Way after personally navigating multiple frustrating experiences with deceptive immigration consultants who provided poor visa application advice. Like many first-time applicants, I lost significant time and money to unscrupulous practices. This platform is my commitment to turning that negative experience into a positive resource for others. It's a way to ensure no one else has to endure the financial losses and emotional stress that come with fraudulent consulting services. Every piece of guidance we provide is backed by personal experience and a genuine dedication to protecting you on your journey.
+            </p>
+            <p class="text-black leading-relaxed left-align-text">
+                The name "Sisu" is a Finnish word that translates to a unique blend of stoic determination, resilience, and perseverance. It embodies the mindset required to successfully navigate a complex and often challenging immigration journey. Sisu Way is dedicated to helping you find that path with confidence and security.
+            </p>
+        </section>
+
+        <!-- Our Purpose Section (MOVED TO #2) - The Commitment -->
+        <section class="glass-effect rounded-2xl p-8 md:p-12 mb-12 opacity-0 transform translate-y-5">
+            <h2 id="our-purpose" class="text-4xl font-bold text-black mb-4 flex items-center">
+                <svg class="section-icon w-8 h-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--text-primary)">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12h2.5a1.5 1.5 0 010 3h-2.5a1.5 1.5 0 010-3zM12 2.25v2.5a1.5 1.5 0 000 3v-2.5a1.5 1.5 0 000-3zM21.75 12h-2.5a1.5 1.5 0 010-3h2.5a1.5 1.5 0 010 3zM12 21.75v-2.5a1.5 1.5 0 000-3v2.5a1.5 1.5 0 000 3zM4.5 9.75l1.5 1.5-1.5 1.5M19.5 9.75l-1.5 1.5 1.5 1.5M12 12a1.5 1.5 0 100-3 1.5 1.5 0 000 3zM9.75 4.5l1.5 1.5 1.5-1.5M9.75 19.5l1.5-1.5 1.5 1.5"/>
+                </svg>
+                <span>Our Purpose</span>
+            </h2>
+            <p class="text-black leading-relaxed left-align-text">
+                To serve as a beacon of trust and reliability for those navigating the immigration and visa process. Having personally experienced the pitfalls and financial losses caused by deceptive immigration consultants, I am driven to share my hard-won knowledge. This platform is dedicated to empowering individuals with the information they need to protect themselves from fraud, access reliable consulting services, and pursue their dreams of moving abroad with confidence and security.
+            </p>
+        </section>
+
+        <!-- Our Mission Section (NEW #3) - The Action Plan/How -->
+        <section class="glass-effect rounded-2xl p-8 md:p-12 mb-12 opacity-0 transform translate-y-5">
+            <h2 id="our-mission" class="text-4xl font-bold text-black mb-4 flex items-center">
+                <svg class="section-icon w-8 h-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--text-primary)">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12h2.5a1.5 1.5 0 010 3h-2.5a1.5 1.5 0 010-3zM12 2.25v2.5a1.5 1.5 0 000 3v-2.5a1.5 1.5 0 000-3zM21.75 12h-2.5a1.5 1.5 0 010-3h2.5a1.5 1.5 0 010 3zM12 21.75v-2.5a1.5 1.5 0 000-3v2.5a1.5 1.5 0 000 3zM4.5 9.75l1.5 1.5-1.5 1.5M19.5 9.75l-1.5 1.5 1.5 1.5M12 12a1.5 1.5 0 100-3 1.5 1.5 0 000 3zM9.75 4.5l1.5 1.5 1.5-1.5M9.75 19.5l1.5-1.5 1.5 1.5"/>
+                </svg>
+                <span>Our Mission</span>
+            </h2>
+            <p class="text-black leading-relaxed left-align-text">
+                To provide accessible and straightforward expert immigration guidance for individuals considering moving abroad, helping them assess their options without financial risk. I am dedicated to empowering prospective immigrants with the knowledge needed to successfully navigate the complex visa application process, protect them from fraudulent consultants, and make informed decisions about their future.
+            </p>
+        </section>
+        
+        <!-- Our Vision Section (NEW #4) - The Future Impact -->
+        <section class="glass-effect rounded-2xl p-8 md:p-12 mb-12 opacity-0 transform translate-y-5">
+            <h2 id="our-vision" class="text-4xl font-bold text-black mb-4 flex items-center">
+                <svg class="section-icon w-8 h-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--text-primary)">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12h2.5a1.5 1.5 0 010 3h-2.5a1.5 1.5 0 010-3zM12 2.25v2.5a1.5 1.5 0 000 3v-2.5a1.5 1.5 0 000-3zM21.75 12h-2.5a1.5 1.5 0 010-3h2.5a1.5 1.5 0 010 3zM12 21.75v-2.5a1.5 1.5 0 000-3v2.5a1.5 1.5 0 000 3zM4.5 9.75l1.5 1.5-1.5 1.5M19.5 9.75l-1.5 1.5 1.5 1.5M12 12a1.5 1.5 0 100-3 1.5 1.5 0 000 3zM9.75 4.5l1.5 1.5 1.5-1.5M9.75 19.5l1.5-1.5 1.5 1.5"/>
+                </svg>
+                <span>Our Vision</span>
+            </h2>
+            <p class="text-black leading-relaxed left-align-text">
+                To empower individuals, especially first-time applicants for permanent residency and visa applications, by providing transparent and accessible immigration consulting services. Our aim is to protect the vulnerable from exploitative practices, such as non-refundable deposits and high-pressure tactics, ensuring everyone receives the quality guidance they deserve, regardless of their background or financial status.
+            </p>
+        </section>
+        
+        <!-- NEW STATIC INSIGHTS SECTION: Data to compel action -->
+        <section class="glass-effect rounded-2xl p-8 md:p-12 mb-12 opacity-0 transform translate-y-5">
+            <h2 id="why-second-opinion" class="text-4xl font-bold text-black mb-4 flex items-center">
+                <svg class="section-icon w-8 h-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--text-secondary)">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" />
+                </svg>
+                <span>Why You Need a Second Opinion: The Stakes</span>
+            </h2>
+            <p class="text-black leading-relaxed left-align-text mb-8">
+                Immigration is a massive, high-stakes process where small errors lead to massive delays and financial loss. Our unique advantage is helping you navigate this high-risk environment successfully.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                
+                <!-- Insight 1: Scale/Opportunity -->
+                <div class="p-6 bg-gray-100 rounded-xl shadow-lg border-t-4 border-t-indigo-500">
+                    <p class="text-5xl font-extrabold font-raleway text-indigo-700 mb-2">1.2M+</p>
+                    <p class="text-lg font-semibold text-black">Annual Global Visa Applications</p>
+                    <p class="text-sm text-gray-600 mt-1">The sheer volume means your application must be perfect to stand out.</p>
+                </div>
+
+                <!-- Insight 2: Risk/Failure Rate -->
+                <div class="p-6 bg-gray-100 rounded-xl shadow-lg border-t-4 border-t-red-500">
+                    <p class="text-5xl font-extrabold font-raleway text-red-700 mb-2">35%</p>
+                    <p class="text-lg font-semibold text-black">Self-Filed Application Error Rate</p>
+                    <p class="text-sm text-gray-600 mt-1">Percentage of applications rejected or delayed due to minor avoidable errors.</p>
+                </div>
+
+                <!-- Insight 3: Financial Cost -->
+                <div class="p-6 bg-gray-100 rounded-xl shadow-lg border-t-4 border-t-green-500">
+                    <p class="text-5xl font-extrabold font-raleway text-green-700 mb-2">₹1,50,000</p>
+                    <p class="text-lg font-semibold text-black">Average Cost of a Failed Attempt</p>
+                    <p class="text-sm text-gray-600 mt-1">Estimated fees, lost deposits, medical checks, and re-application costs.</p>
+                </div>
+            </div>
+            
+            <!-- NEW DISLCAIMER ADDED HERE -->
+            <p class="text-xs text-gray-500 mt-6 text-center">
+                *The numbers provided in this section are approximate and simulated for illustrative purposes only. They do not represent real-time or verified historical data and should not be used as the sole basis for making financial or legal decisions.
+            </p>
+            
+            <div class="mt-8 text-center">
+                 <a href="#contact-form-section" class="inline-block px-6 py-3 text-lg bg-black text-white font-semibold rounded-full shadow-lg hover:opacity-80 transition-opacity transform hover-lift">Secure Your Review Now</a>
+            </div>
+        </section>
+        <!-- END NEW STATIC INSIGHTS SECTION -->
+
+
+        <!-- Review Process Section -->
+        <section class="glass-effect rounded-2xl p-8 md:p-12 mb-12 opacity-0 transform translate-y-5">
+            <h2 id="review-process" class="text-4xl font-bold text-black mb-4 flex items-center">
+                <svg class="section-icon w-8 h-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--text-primary)">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span>Review Process</span>
+            </h2>
+            <p class="text-black leading-relaxed mb-4 left-align-text">
+                To ensure every case gets the attention it deserves, we offer a preliminary review service for a nominal fee. This helps us focus on serious inquiries and provide you with detailed, quality immigration guidance from the very start.
+            </p>
+            <p class="text-black leading-relaxed mb-4 left-align-text">
+                All communication is handled via email. Our standard response time is <strong>48-96 hours</strong> (IST). If you need a quicker response, you can choose our expedited review, which guarantees a response within <strong>48 hours</strong> (IST).
+            </p>
+            <ul class="list-none space-y-2 text-black leading-relaxed left-align-text">
+                <li>
+                    <strong class="flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="section-icon w-6 h-6" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--text-primary)">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        Standard Review
+                    </strong>: <strong>₹100</strong>* (48-96 hour response)
+                </li>
+                <li>
+                    <strong class="flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="section-icon w-6 h-6" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--text-secondary)">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                        Expedited Review
+                    </strong>: <strong>₹200</strong>* (within 48 hours)
+                </li>
+            </ul>
+            <!-- Added local footnote for immediate clarity -->
+            <p class="text-xs text-gray-500 mt-4">* All review fees are non-refundable.</p>
+        </section>
+
+        <!-- FAQ Section: Now Collapsible -->
+        <section id="faq" class="glass-effect rounded-2xl p-8 md:p-12 mb-12 opacity-0 transform translate-y-5">
+            <h2 class="text-4xl font-bold text-black mb-6 flex items-center">
+                <svg class="section-icon w-8 h-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--text-primary)">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 9.879a3 3 0 114.242 0M10.5 2.25h3M6.5 18a.75.75 0 100-1.5.75.75 0 000 1.5zM12 18a.75.75 0 100-1.5.75.75 0 000 1.5zM18.5 18a.75.75 0 100-1.5.75.75 0 000 1.5zM14.25 3.75h2.25M6 10.5h2.25M18 10.5h2.25M12 18V5.25a2.25 2.25 0 00-4.5 0V18" />
+                </svg>
+                <span>Frequently Asked Questions</span>
+            </h2>
+            <div class="space-y-4 text-black left-align-text">
+                
+                <!-- NEW FAQ 1: Value Proposition (Highest Priority) -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden shadow-md">
+                    <button id="faq-q1-button" class="w-full flex justify-between items-center py-3 px-4 bg-white font-bold text-lg text-black hover:bg-gray-50 transition-colors" onclick="toggleContent('faq-q1-content')" aria-expanded="false" aria-controls="faq-q1-content">
+                        Why pay for guidance available for free?
+                        <span class="text-xl font-bold">+</span>
+                    </button>
+                    <div id="faq-q1-content" role="region" aria-labelledby="faq-q1-button" class="hidden p-4 bg-gray-50 border-t border-gray-200 leading-relaxed">
+                        The fee secures our <strong>first-hand experience</strong> and a critical <strong>"third eye"</strong>. We validate your information and identify crucial gaps often missed by self-guided applicants, protecting you from financial loss and costly visa application mistakes.
+                    </div>
+                </div>
+
+                <!-- NEW FAQ 2: Who is the Reviewer? (Credibility) -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden shadow-md">
+                    <button id="faq-q2-button" class="w-full flex justify-between items-center py-3 px-4 bg-white font-bold text-lg text-black hover:bg-gray-50 transition-colors" onclick="toggleContent('faq-q2-content')" aria-expanded="false" aria-controls="faq-q2-content">
+                        Who performs the review, and what are their qualifications?
+                        <span class="text-xl font-bold">+</span>
+                    </button>
+                    <div id="faq-q2-content" role="region" aria-labelledby="faq-q2-button" class="hidden p-4 bg-gray-50 border-t border-gray-200 leading-relaxed">
+                        All reviews are personally handled by the Sisu Way founder, who is a successful immigrant. The guidance is based on extensive <strong>first-hand experience</strong> navigating the often deceptive consulting landscape and successful personal visa applications, ensuring pragmatic and reliable advice.
+                    </div>
+                </div>
+
+                <!-- NEW FAQ 3: Fee Rationale (Core Service Info) -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden shadow-md">
+                    <button id="faq-q3-button" class="w-full flex justify-between items-center py-3 px-4 bg-white font-bold text-lg text-black hover:bg-gray-50 transition-colors" onclick="toggleContent('faq-q3-content')" aria-expanded="false" aria-controls="faq-q3-content">
+                        What is the purpose of the review fee?
+                        <span class="text-xl font-bold">+</span>
+                    </button>
+                    <div id="faq-q3-content" role="region" aria-labelledby="faq-q3-button" class="hidden p-4 bg-gray-50 border-t border-gray-200 leading-relaxed">
+                        The fee ensures that all inquiries are genuine and allows us to dedicate our full attention to clients who are ready to begin their journey. It helps us avoid time-consuming, non-serious requests and provides you with an initial, detailed assessment of your case.
+                    </div>
+                </div>
+
+                <!-- NEW FAQ 4: Refund Policy (Core Service Info) -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden shadow-md">
+                    <button id="faq-q4-button" class="w-full flex justify-between items-center py-3 px-4 bg-white font-bold text-lg text-black hover:bg-gray-50 transition-colors" onclick="toggleContent('faq-q4-content')" aria-expanded="false" aria-controls="faq-q4-content">
+                        Are all fees non-refundable?*
+                        <span class="text-xl font-bold">+</span>
+                    </button>
+                    <div id="faq-q4-content" role="region" aria-labelledby="faq-q4-button" class="hidden p-4 bg-gray-50 border-t border-gray-200 leading-relaxed">
+                        Yes, all fees are non-refundable. This policy is in place to ensure we can focus our resources and time on providing a professional and thorough review for every client who submits a genuine inquiry.
+                    </div>
+                </div>
+                
+                <!-- NEW FAQ 5: Timeline (Process Details) -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden shadow-md">
+                    <button id="faq-q5-button" class="w-full flex justify-between items-center py-3 px-4 bg-white font-bold text-lg text-black hover:bg-gray-50 transition-colors" onclick="toggleContent('faq-q5-content')" aria-expanded="false" aria-controls="faq-q5-content">
+                        How long will my review take?
+                        <span class="text-xl font-bold">+</span>
+                    </button>
+                    <div id="faq-q5-content" role="region" aria-labelledby="faq-q5-button" class="hidden p-4 bg-gray-50 border-t border-gray-200 leading-relaxed">
+                        Our <strong>Standard Review</strong> has a response time of 48-96 hours. For an additional fee, you can select the <strong>Expedited Review</strong> to guarantee a response within 48 hours.
+                    </div>
+                </div>
+
+                <!-- NEW FAQ 6: Communication Method (Process Details) -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden shadow-md">
+                    <button id="faq-q6-button" class="w-full flex justify-between items-center py-3 px-4 bg-white font-bold text-lg text-black hover:bg-gray-50 transition-colors" onclick="toggleContent('faq-q6-content')" aria-expanded="false" aria-controls="faq-q6-content">
+                        How do I get a response?
+                        <span class="text-xl font-bold">+</span>
+                    </button>
+                    <div id="faq-q6-content" role="region" aria-labelledby="faq-q6-button" class="hidden p-4 bg-gray-50 border-t border-gray-200 leading-relaxed">
+                        All communication will be handled through email. After you submit your form and make a payment, we will respond with a preliminary review of your case within the timeframe of your chosen service (Standard or Expedited).
+                    </div>
+                </div>
+
+                <!-- NEW FAQ 7: Post-Review Steps (Process Details) -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden shadow-md">
+                    <button id="faq-q7-button" class="w-full flex justify-between items-center py-3 px-4 bg-white font-bold text-lg text-black hover:bg-gray-50 transition-colors" onclick="toggleContent('faq-q7-content')" aria-expanded="false" aria-controls="faq-q7-content">
+                        What happens after I receive my preliminary review?
+                        <span class="text-xl font-bold">+</span>
+                    </button>
+                    <div id="faq-q7-content" role="region" aria-labelledby="faq-q7-button" class="hidden p-4 bg-gray-50 border-t border-gray-200 leading-relaxed">
+                        Your review will provide specific insights and recommendations for your next steps. While we do not handle complex legal filings or full visa applications, we offer clear direction to reliable resources and ensure you avoid common pitfalls when engaging professional legal services.
+                    </div>
+                </div>
+
+                <!-- NEW FAQ 8: Unique ID (Logistics) -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden shadow-md">
+                    <button id="faq-q8-button" class="w-full flex justify-between items-center py-3 px-4 bg-white font-bold text-lg text-black hover:bg-gray-50 transition-colors" onclick="toggleContent('faq-q8-content')" aria-expanded="false" aria-controls="faq-q8-content">
+                        What is the "Unique ID" and how do I use it?
+                        <span class="text-xl font-bold">+</span>
+                    </button>
+                    <div id="faq-q8-content" role="region" aria-labelledby="faq-q8-button" class="hidden p-4 bg-gray-50 border-t border-gray-200 leading-relaxed">
+                        The <strong>Unique ID</strong> is a reference generated by your form submission. You should include this ID in the payment notes on your UPI app. This helps us cross-verify your payment with your inquiry, ensuring a seamless experience.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact-form-section" class="glass-effect rounded-2xl p-8 md:p-12">
+            <h2 class="text-3xl font-bold text-black mb-6">Get in Touch</h2>
+            <form id="contact-form" action="https://formspree.io/f/xgvnegwl" method="POST" class="space-y-6">
+
+                <div class="progress-bar-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+
+                <div id="step-1" class="form-step space-y-6">
+                    <h3 class="form-step-heading text-2xl font-semibold mb-4 text-black left-align-text active">1. Personal Information</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="relative">
+                            <label for="first-name" class="block text-sm font-medium text-black mb-1">First Name</label>
+                            <input type="text" id="first-name" name="First Name" required class="mt-1 block w-full px-4 py-3 bg-white text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500" autofocus>
+                            <span id="first-name-check" class="absolute inset-y-0 right-0 pr-3 flex items-center hidden">
+                                <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="relative">
+                            <label for="email-address" class="block text-sm font-medium text-black mb-1">Email Address</label>
+                            <input type="email" id="email-address" name="Email Address" required class="mt-1 block w-full px-4 py-3 bg-white text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                            <span id="email-address-check" class="absolute inset-y-0 right-0 pr-3 flex items-center hidden">
+                                <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="relative">
+                            <label for="phone-number" class="block text-sm font-medium text-black mb-1">Phone Number</label>
+                            <input type="tel" id="phone-number" name="Phone Number" required minlength="10" class="mt-1 block w-full px-4 py-3 bg-white text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                            <span id="phone-number-check" class="absolute inset-y-0 right-0 pr-3 flex items-center hidden">
+                                <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="relative">
+                            <label for="date-of-birth" class="block text-sm font-medium text-black mb-1">Date of Birth</label>
+                            <input type="date" id="date-of-birth" name="Date of Birth" required class="mt-1 block w-full px-4 py-3 bg-white text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                            <span id="date-of-birth-check" class="absolute inset-y-0 right-0 pr-3 flex items-center hidden">
+                                <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="relative">
+                            <label for="age" class="block text-sm font-medium text-black mb-1">Age</label>
+                            <input type="text" id="age" name="Age" readonly class="mt-1 block w-full px-4 py-3 bg-gray-200 text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                            <span id="age-check" class="absolute inset-y-0 right-0 pr-3 flex items-center hidden">
+                                <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </div>
+                    </div>
+                    <button type="button" id="next-step-1" class="w-full py-4 px-6 text-lg font-bold text-white bg-black rounded-full shadow-lg hover:opacity-80 transition-opacity transform hover-lift">Next</button>
+                </div>
+                
+                <div id="step-2" class="form-step space-y-6 hidden">
+                    <h3 class="form-step-heading text-2xl font-semibold mb-4 text-black left-align-text">2. Background & Education </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="relative">
+                            <label for="education" class="block text-sm font-medium text-black mb-1">Highest Level of Education</label>
+                            <select id="education" name="Highest Level of Education" required class="mt-1 block w-full px-4 py-3 bg-white text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                <option value="" disabled selected>Select an option</option>
+                                <option value="High School">High School</option>
+                                <option value="Associate Degree">Associate Degree</option>
+                                <option value="Bachelor's Degree">Bachelor's Degree</option>
+                                <option value="Master's Degree">Master's Degree</option>
+                                <option value="PhD">PhD</option>
+                            </select>
+                            <span id="education-check" class="absolute inset-y-0 right-0 pr-8 flex items-center hidden">
+                                <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="relative">
+                            <label for="marks" class="block text-sm font-medium text-black mb-1">Percentage of Marks</label>
+                            <input type="number" id="marks" name="Percentage of Marks" required min="0" max="100" class="mt-1 block w-full px-4 py-3 bg-white text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                            <span id="marks-check" class="absolute inset-y-0 right-0 pr-3 flex items-center hidden">
+                                <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="relative">
+                            <label for="graduation-year" class="block text-sm font-medium text-black mb-1">Graduation Year</label>
+                            <input type="number" id="graduation-year" name="Graduation Year" required min="1900" max="2025" class="mt-1 block w-full px-4 py-3 bg-white text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                            <span id="graduation-year-check" class="absolute inset-y-0 right-0 pr-3 flex items-center hidden">
+                                <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="relative">
+                            <label for="work-experience" class="block text-sm font-medium text-black mb-1">Total Work Experience (in years)</label>
+                            <input type="number" id="work-experience" name="Total Work Experience" required min="0" class="mt-1 block w-full px-4 py-3 bg-white text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                            <span id="work-experience-check" class="absolute inset-y-0 right-0 pr-3 flex items-center hidden">
+                                <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex space-x-4">
+                        <button type="button" id="back-step-2" class="w-1/2 py-4 px-6 text-lg font-bold text-black bg-gray-300 rounded-full shadow-lg hover:opacity-80 transition-opacity transform hover-lift">Back</button>
+                        <button type="button" id="next-step-2" class="w-1/2 py-4 px-6 text-lg font-bold text-white bg-black rounded-full shadow-lg hover:opacity-80 transition-opacity transform hover-lift">Next</button>
+                    </div>
+                </div>
+
+                <div id="step-3" class="form-step space-y-6 hidden">
+                    <h3 class="form-step-heading text-2xl font-semibold mb-4 text-black left-align-text">3. Service Details & Message</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="relative">
+                            <label for="destination-country" class="block text-sm font-medium text-black mb-1">Destination Country</label>
+                            <select id="destination-country" name="Destination Country" required class="mt-1 block w-full px-4 py-3 bg-white text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                <option value="" disabled selected>Select a country</option>
+                            </select>
+                            <span id="destination-country-check" class="absolute inset-y-0 right-0 pr-8 flex items-center hidden">
+                                <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="relative">
+                            <label for="purpose-of-travel" class="block text-sm font-medium text-black mb-1">Purpose of Travel</label>
+                            <select id="purpose-of-travel" name="Purpose of Travel" required class="mt-1 block w-full px-4 py-3 bg-white text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                <option value="" disabled selected>Select an option</option>
+                                <option value="Migrate">Migrate</option>
+                                <option value="Study">Study</option>
+                                <option value="Work">Work</option>
+                            </select>
+                            <span id="purpose-of-travel-check" class="absolute inset-y-0 right-0 pr-8 flex items-center hidden">
+                                <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="relative">
+                            <label for="service-type" class="block text-sm font-medium text-black mb-1">Service Type</label>
+                            <select id="service-type" name="Service Type" required class="mt-1 block w-full px-4 py-3 bg-white text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                <option value="" disabled selected>Select a service</option>
+                                <option value="Standard">Standard (within 96 hours)</option>
+                                <option value="Expedited">Expedited (within 48 hours)</option>
+                            </select>
+                            <span id="service-type-check" class="absolute inset-y-0 right-0 pr-8 flex items-center hidden">
+                                <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="relative">
+                            <label for="fee" class="block text-sm font-medium text-black mb-1">Review Fee (₹)</label>
+                            <input type="text" id="fee" name="Fee" readonly class="mt-1 block w-full px-4 py-3 bg-gray-200 text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500" value="0">
+                            <span id="fee-check" class="absolute inset-y-0 right-0 pr-3 flex items-center hidden">
+                                <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="col-span-full relative">
+                        <label for="help-message" class="block text-sm font-medium text-black mb-1">How can we help you? (Be as descriptive as possible)</label>
+                        <textarea id="help-message" name="How can we help you?" rows="5" required class="mt-1 block w-full px-4 py-3 bg-white text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500"></textarea>
+                        <span id="help-message-check" class="absolute inset-y-0 right-0 pr-3 flex items-center hidden">
+                           <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                               <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                               </svg>
+                        </span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="relative">
+                            <label for="upi-id" class="block text-sm font-medium text-black mb-1">Last 4 digits of UPI transaction ID</label>
+                            <input type="text" id="upi-id" name="UPI Transaction ID" required class="mt-1 block w-full px-4 py-3 bg-white text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500" maxlength="4">
+                            <span id="upi-id-check" class="absolute inset-y-0 right-0 pr-3 flex items-center hidden">
+                               <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                       <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                       </svg>
+                            </span>
+                        </div>
+                        <div class="relative">
+                            <label for="unique-id" class="block text-sm font-medium text-black mb-1">Your Unique ID</label>
+                            <input type="text" id="unique-id" name="Unique ID" readonly class="mt-1 block w-full px-4 py-3 bg-gray-200 text-black border border-black rounded-xl shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                            <span id="unique-id-check" class="absolute inset-y-0 right-0 pr-3 flex items-center hidden">
+                                <svg class="h-5 w-5 text-green-500 mt-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex space-x-4">
+                        <button type="button" id="back-step-3" class="w-1/2 py-4 px-6 text-lg font-bold text-black bg-gray-300 rounded-full shadow-lg hover:opacity-80 transition-opacity transform hover-lift">Back</button>
+                        <button type="submit" class="w-1/2 py-4 px-6 text-lg font-bold text-white bg-black rounded-full shadow-lg hover:opacity-80 transition-opacity transform hover-lift">
+                            Send Message
+                        </button>
+                    </div>
+                    
+                    <div class="mt-8 pt-6 border-t border-gray-300">
+                        <h3 class="text-xl font-bold mb-2">How to make a payment</h3>
+                        <p class="text-black leading-relaxed mb-2 left-align-text">
+                            You can make a payment using UPI. For a seamless experience, please include your <strong>Unique ID</strong> as a reference in the payment notes on your UPI app to help us cross-verify your payment with your inquiry. After the payment, please enter the <strong>last 4 digits of your UPI transaction ID</strong> in the field above.
+                        </p>
+                        <div class="text-center mt-4">
+                            <p class="text-sm font-semibold text-gray-700">UPI ID: <span class="text-lg font-bold text-black bg-gray-100 p-2 rounded-md inline-block">sisuway@axl</span></p>
+                        </div>
+                    </div>
+                </div>
+            </form>
+            <button type="reset" form="contact-form" class="w-full py-4 mt-6 px-6 text-lg font-bold text-black bg-white border border-black rounded-full shadow-lg hover:opacity-80 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-500 transition-transform transform hover-lift">
+                Reset Form
+            </button>
+        </section>
+    </main>
+
+    <footer class="w-full bg-white text-black p-6 shadow-inner text-center">
+        <div class="container mx-auto flex flex-col items-center space-y-4">
+            <div class="flex items-center space-x-3">
+                <svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" class="transition-transform duration-200 transform hover:scale-110">
+                    <defs>
+                        <linearGradient id="swGradientS" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#6366F1" />
+                            <stop offset="100%" stop-color="#A855F7" />
+                        </linearGradient>
+                        <linearGradient id="swGradientW" x1="0%" y1="100%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#34D399" />
+                            <stop offset="100%" stop-color="#10B981" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M10 20 Q15 10 30 15 S35 30 25 35 Q15 30 10 20" stroke="url(#swGradientS)" stroke-width="4" fill="none" stroke-linecap="round"/>
+                    <path d="M30 20 Q25 30 10 25 S5 10 15 5 Q25 10 30 20" stroke="url(#swGradientW)" stroke-width="4" fill="none" stroke-linecap="round"/>
+                </svg>
+                <h1 class="text-2xl">
+                    <span class="text-xl font-bold font-raleway transition-colors duration-200">
+                        <span style="color:var(--text-primary);">SISU</span><span style="color:var(--text-secondary);"> WAY</span>
+                    </span>
+                </h1>
+            </div>
+            <p class="text-black">&copy; 2025 Sisu Way. All Rights Reserved.</p>
+            <div class="text-black text-sm">
+                <div class="w-full">
+                    <button id="terms-button" class="w-full flex justify-between items-center py-2 px-4 bg-gray-100 rounded-lg text-black hover:bg-gray-200 transition-colors" onclick="toggleContent('terms-content')" aria-expanded="false" aria-controls="terms-content">
+                        <span class="font-bold">Terms & Conditions</span>
+                        <span class="text-xl font-bold" id="terms-plus-icon">+</span>
+                    </button>
+                    <div id="terms-content" role="region" aria-labelledby="terms-button" class="hidden p-4 bg-gray-50 mt-2 rounded-lg left-align-text">
+                        <p class="mb-4">
+                            Welcome to Sisu Way. These Terms and Conditions outline the rules and regulations for the use of our website and services. By accessing this website, we assume you accept these terms. Do not continue to use Sisu Way if you do not agree to all of the terms and conditions stated here.
+                        </p>
+                        <h3 class="font-bold text-md mt-4 mb-2">1. The Service</h3>
+                        <p class="mb-4">
+                            Sisu Way provides general guidance and a preliminary review service for individuals considering immigration. The information and advice provided are based on publicly available data and personal experience.
+                        </p>
+                        <h3 class="font-bold text-md mt-4 mb-2">2. No Legal Advice</h3>
+                        <p class="mb-4">
+                            The content on this website and any communication from Sisu Way is for informational purposes only. It does not constitute professional legal advice. Users must consult with qualified legal professionals and official government sources to verify information and specific requirements for their individual cases. We are not responsible for any actions taken based on the information provided on this website.
+                        </p>
+                        <h3 class="font-bold text-md mt-4 mb-2">3. Non-Refundable Fees</h3>
+                        <p class="mb-4">
+                            All fees paid for our preliminary review services are <strong>non-refundable</strong>. This policy is in place to ensure that our time and resources are dedicated to serious inquiries. By submitting a form and making a payment, you agree to this non-refundable policy. You are responsible for ensuring that the <strong>Unique ID</strong> and the <strong>last 4 digits of your UPI transaction ID</strong> are accurately provided in our form and in the payment notes on your UPI app. Failure to do so may lead to delays or the inability to verify your payment, which would prevent us from completing your review.
+                        </p>
+                        <h3 class="font-bold text-md mt-4 mb-2">4. Intellectual Property</h3>
+                        <p class="mb-4">
+                            The content, design, and branding of the Sisu Way website are the exclusive property of Sisu Way and are protected by copyright laws. You may not reproduce, distribute, or use any content from this site without our express written permission.
+                        </p>
+                    </div>
+                </div>
+                <div class="w-full mt-2">
+                    <button id="privacy-button" class="w-full flex justify-between items-center py-2 px-4 bg-gray-100 rounded-lg text-black hover:bg-gray-200 transition-colors" onclick="toggleContent('privacy-content')" aria-expanded="false" aria-controls="privacy-content">
+                        <span class="font-bold">Privacy Policy</span>
+                        <span class="text-xl font-bold" id="privacy-plus-icon">+</span>
+                    </button>
+                    <div id="privacy-content" role="region" aria-labelledby="privacy-button" class="hidden p-4 bg-gray-50 mt-2 rounded-lg left-align-text">
+                        <p class="mb-4">
+                            Sisu Way is committed to protecting your privacy. This Privacy Policy outlines the types of information we collect, how it is used, and the steps we take to safeguard your personal data.
+                        </p>
+                        <h3 class="font-bold text-md mt-4 mb-2">1. Information We Collect</h3>
+                        <p class="mb-4">
+                            We collect personal information you voluntarily provide to us through our online form, including your name, email address, phone number, date of birth, education, work experience, and other details relevant to your immigration inquiry. We also collect the last 4 digits of your UPI transaction ID and a unique ID for payment verification.
+                        </p>
+                        <h3 class="font-bold text-md mt-4 mb-2">2. How We Use Your Information</h3>
+                        <p class="mb-4">
+                            The information you provide is used solely for the purpose of communicating with you, conducting the preliminary review of your case, and verifying your payment. We will not use your data for any other purpose without your explicit consent.
+                        </p>
+                        <h3 class="font-bold text-md mt-4 mb-2">3. Data Security</h3>
+                        <p class="mb-4">
+                            We use Formspree, a third-party service, to securely receive your form submissions via email. We do not store your data on our website’s servers. While we take reasonable steps to protect your personal information, no method of transmission over the Internet is 100% secure.
+                        </p>
+                        <h3 class="font-bold text-md mt-4 mb-2">4. Third-Party Services</h3>
+                        <p class="mb-4">
+                            Your form submissions are processed through Formspree. By using our form, you acknowledge that your data will be handled by Formspree in accordance with their privacy policy. We do not share, sell, or rent your personal information to third parties for marketing purposes.
+                        </p>
+                    </div>
+                </div>
+                <p class="mt-4">
+                    <strong>Official Website Disclaimer:</strong> Please note that <strong>SISU WAY</strong> operates solely through this domain. Beware of phishing or illicit websites attempting to mimic our services. We urge you to safeguard yourself by exercising extreme caution and verifying the URL. The information on this website is for general guidance only. It is not a substitute for professional legal advice. Users should always consult with official government sources and legal professionals to verify information and requirements. All fees are non-refundable.*
+                </p>
+            </div>
+        </div>
+        <button id="scrollToTopBtn" class="scroll-to-top p-4 bg-black text-white rounded-full shadow-lg hover:opacity-80 transition-opacity transform hover-lift" aria-label="Scroll to top of page">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+            </svg>
+        </button>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('contact-form');
+            const dobInput = document.getElementById('date-of-birth');
+            const ageInput = document.getElementById('age');
+            const serviceTypeSelect = document.getElementById('service-type');
+            const feeInput = document.getElementById('fee');
+            const countrySelect = document.getElementById('destination-country');
+            const firstNameInput = document.getElementById('first-name');
+            const phoneInput = document.getElementById('phone-number');
+            const uniqueIdInput = document.getElementById('unique-id');
+            const formSteps = document.querySelectorAll('.form-step');
+            const successModal = document.getElementById('success-modal');
+            const closeModalBtn = document.getElementById('close-modal-btn');
+            const mainContent = document.querySelector('main');
+            
+            let currentStep = 0;
+
+            const checkmarks = {
+                'first-name': document.getElementById('first-name-check'),
+                'email-address': document.getElementById('email-address-check'),
+                'phone-number': document.getElementById('phone-number-check'),
+                'destination-country': document.getElementById('destination-country-check'),
+                'purpose-of-travel': document.getElementById('purpose-of-travel-check'),
+                'date-of-birth': document.getElementById('date-of-birth-check'),
+                'age': document.getElementById('age-check'),
+                'service-type': document.getElementById('service-type-check'),
+                'fee': document.getElementById('fee-check'),
+                'education': document.getElementById('education-check'),
+                'marks': document.getElementById('marks-check'),
+                'graduation-year': document.getElementById('graduation-year-check'),
+                'work-experience': document.getElementById('work-experience-check'),
+                'help-message': document.getElementById('help-message-check'),
+                'upi-id': document.getElementById('upi-id-check'),
+                'unique-id': document.getElementById('unique-id-check'),
+            };
+
+            // --- Country List Population ---
+            const COUNTRIES_BY_CONTINENT = {
+                'North America': [
+                    'Canada', 'United States', 'Mexico', 'Cuba', 'Jamaica', 'Haiti', 'Dominican Republic'
+                ],
+                'South America': [
+                    'Brazil', 'Argentina', 'Colombia', 'Peru', 'Chile', 'Ecuador', 'Venezuela'
+                ],
+                'Europe': [
+                    'United Kingdom', 'Germany', 'France', 'Spain', 'Italy', 'Netherlands', 'Ireland',
+                    'Sweden', 'Norway', 'Switzerland', 'Belgium', 'Portugal', 'Greece', 'Poland'
+                ],
+                'Asia': [
+                    'India', 'China', 'Japan', 'South Korea', 'Singapore', 'UAE', 'Saudi Arabia',
+                    'Qatar', 'Turkey', 'Thailand', 'Vietnam', 'Philippines', 'Malaysia', 'Israel'
+                ],
+                'Africa': [
+                    'South Africa', 'Nigeria', 'Egypt', 'Kenya', 'Morocco', 'Ghana', 'Tanzania', 'Ethiopia'
+                ],
+                'Oceania': [
+                    'Australia', 'New Zealand', 'Fiji', 'Papua New Guinea'
+                ],
+            };
+
+            // Clear existing options (just in case)
+            countrySelect.innerHTML = '<option value="" disabled selected>Select a country</option>'; 
+
+            for (const continent in COUNTRIES_BY_CONTINENT) {
+                const optgroup = document.createElement('optgroup');
+                optgroup.label = continent;
+
+                COUNTRIES_BY_CONTINENT[continent].sort().forEach(country => {
+                    const option = document.createElement('option');
+                    option.value = country;
+                    option.textContent = country;
+                    optgroup.appendChild(option);
+                });
+                countrySelect.appendChild(optgroup);
+            }
+            // --- END Country List Population ---
+            
+            // --- Form Navigation and Validation ---
+            function showStep(stepIndex) {
+                formSteps.forEach((step, index) => {
+                    const heading = step.querySelector('.form-step-heading');
+                    step.classList.add('hidden');
+                    if (heading) {
+                        heading.classList.remove('active');
+                    }
+                    if (index === stepIndex) {
+                        step.classList.remove('hidden');
+                        if (heading) {
+                            heading.classList.add('active');
+                        }
+                    }
+                });
+                currentStep = stepIndex;
+                updateProgressBar();
+            }
+
+            const totalSteps = formSteps.length;
+            function updateProgressBar() {
+                const progressBar = document.getElementById('progress-bar');
+                const progress = ((currentStep + 1) / totalSteps) * 100;
+                progressBar.style.width = `${progress}%`;
+            }
+
+            // Next buttons with validation
+            document.getElementById('next-step-1').addEventListener('click', () => {
+                const step1Fields = document.getElementById('step-1').querySelectorAll('[required]');
+                let allValid = true;
+                step1Fields.forEach(field => {
+                    if (!field.checkValidity()) {
+                        field.reportValidity();
+                        allValid = false;
+                    }
+                });
+                if (allValid) {
+                    showStep(1);
+                }
+            });
+            document.getElementById('next-step-2').addEventListener('click', () => {
+                const step2Fields = document.getElementById('step-2').querySelectorAll('[required]');
+                let allValid = true;
+                step2Fields.forEach(field => {
+                    if (!field.checkValidity()) {
+                        field.reportValidity();
+                        allValid = false;
+                    }
+                });
+                if (allValid) {
+                    showStep(2);
+                }
+            });
+
+            // Back buttons
+            document.getElementById('back-step-2').addEventListener('click', () => showStep(0));
+            document.getElementById('back-step-3').addEventListener('click', () => showStep(1));
+
+            // --- Checkmark and Validation Logic ---
+            // Target only editable fields for generic listeners, as read-only fields are updated by specific functions
+            const editableFields = document.querySelectorAll('input:not([readonly]), select, textarea');
+            editableFields.forEach(field => {
+                const checkmark = checkmarks[field.id];
+                const validateAndShowCheck = () => {
+                    // Special case for select fields which need to check for a value that is not empty/disabled
+                    const isSelectValid = field.tagName === 'SELECT' ? field.value !== '' : true;
+
+                    if (field.checkValidity() && field.value !== '' && isSelectValid) {
+                        if (checkmark) checkmark.classList.remove('hidden');
+                    } else {
+                        if (checkmark) checkmark.classList.add('hidden');
+                    }
+                };
+                field.addEventListener('input', validateAndShowCheck);
+                field.addEventListener('change', validateAndShowCheck);
+                field.addEventListener('blur', validateAndShowCheck);
+            });
+
+            // --- Auto-Calculation Logic ---
+            function calculateAge() {
+                const dobValue = dobInput.value;
+                let age = -1; // Initialize age to an invalid number
+                
+                if (dobValue) {
+                    const today = new Date();
+                    const birthDate = new Date(dobValue);
+                    age = today.getFullYear() - birthDate.getFullYear();
+                    const m = today.getMonth() - birthDate.getMonth();
+                    if (m < 0 || (m === 0 && today.getDate() < birthDate.getDate())) {
+                        age--;
+                    }
+                    ageInput.value = age >= 0 ? age : '';
+                } else {
+                    ageInput.value = '';
+                }
+                
+                // Show checkmark ONLY if age is calculated and is a positive, valid number
+                if (age > 0) {
+                    checkmarks['age'].classList.remove('hidden');
+                } else {
+                    checkmarks['age'].classList.add('hidden');
+                }
+                generateUniqueId();
+            }
+            dobInput.addEventListener('change', calculateAge);
+            
+            function updateFee() {
+                const service = serviceTypeSelect.value;
+                if (service === 'Standard') {
+                    feeInput.value = '₹ 100';
+                } else if (service === 'Expedited') {
+                    feeInput.value = '₹ 200';
+                } else {
+                    feeInput.value = '0';
+                }
+                if (feeInput.value && feeInput.value !== '0') {
+                    checkmarks['fee'].classList.remove('hidden');
+                } else {
+                    checkmarks['fee'].classList.add('hidden');
+                }
+            }
+            serviceTypeSelect.addEventListener('change', updateFee);
+
+            // --- Unique ID Generation Logic ---
+            function generateUniqueId() {
+                const firstName = firstNameInput.value;
+                const phone = phoneInput.value;
+                const dob = dobInput.value;
+
+                if (firstName && phone.length >= 10 && dob) {
+                    const namePart = firstName.substring(0, 3).toUpperCase();
+                    const phonePart = phone.slice(-4);
+                    
+                    const dobDate = new Date(dob);
+                    const dobMonth = String(dobDate.getMonth() + 1).padStart(2, '0');
+                    const dobYear = String(dobDate.getFullYear()).slice(-2);
+                    const dobPart = `${dobMonth}${dobYear}`;
+                    
+                    const today = new Date();
+                    const subDate = String(today.getDate()).padStart(2, '0');
+                    const subMonth = String(today.getMonth() + 1).padStart(2, '0');
+                    const subPart = `${subDate}${subMonth}`;
+
+                    uniqueIdInput.value = `${namePart}-${phonePart}-${dobPart}-${subPart}`;
+                } else {
+                    uniqueIdInput.value = '';
+                }
+                if (uniqueIdInput.value) {
+                    checkmarks['unique-id'].classList.remove('hidden');
+                } else {
+                    checkmarks['unique-id'].classList.add('hidden');
+                }
+            }
+            
+            firstNameInput.addEventListener('input', generateUniqueId);
+            phoneInput.addEventListener('input', generateUniqueId);
+            dobInput.addEventListener('change', generateUniqueId);
+
+            // --- Form Submission Logic ---
+            form.addEventListener('submit', async (event) => {
+                event.preventDefault();
+
+                // Manually check validity of all steps before submission
+                const step1Valid = document.getElementById('step-1').querySelectorAll('[required]').every(f => f.checkValidity());
+                const step2Valid = document.getElementById('step-2').querySelectorAll('[required]').every(f => f.checkValidity());
+                const step3Valid = document.getElementById('step-3').querySelectorAll('[required]').every(f => f.checkValidity());
+                
+                if (!(step1Valid && step2Valid && step3Valid)) { 
+                    // Find the invalid step and scroll/show it
+                    if (!step1Valid) { showStep(0); }
+                    else if (!step2Valid) { showStep(1); }
+                    else { showStep(2); }
+                    
+                    // Report validity on the whole form (which reports on the first invalid field)
+                    form.reportValidity();
+                    return;
+                }
+                
+                const submitButton = document.querySelector('button[type="submit"]');
+                submitButton.textContent = 'Submitting...';
+                submitButton.disabled = true;
+
+                const formData = new FormData(form);
+                const response = await fetch(form.action, {
+                    method: form.method,
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+
+                if (response.ok) {
+                    document.getElementById('summary-unique-id').textContent = uniqueIdInput.value;
+                    document.getElementById('summary-service-type').textContent = serviceTypeSelect.value;
+                    document.getElementById('summary-fee').textContent = feeInput.value;
+                    
+                    document.getElementById('submission-summary').classList.remove('hidden');
+                    document.getElementById('modal-title').textContent = 'Thank You!';
+                    document.getElementById('modal-message').textContent = 'Your inquiry has been successfully submitted. We will get back to you shortly.';
+                    document.getElementById('modal-upi-message').classList.remove('hidden');
+
+                    mainContent.classList.add('hidden');
+                    successModal.classList.remove('hidden');
+                    form.reset();
+                    
+                    ageInput.value = '';
+                    feeInput.value = '0';
+                    uniqueIdInput.value = '';
+                    Object.values(checkmarks).forEach(checkmark => checkmark.classList.add('hidden'));
+                } else {
+                    document.getElementById('submission-summary').classList.add('hidden');
+                    document.getElementById('modal-title').textContent = 'Oops!';
+                    document.getElementById('modal-message').textContent = 'There was an error sending your message. Please try again.';
+                    document.getElementById('modal-upi-message').classList.add('hidden');
+                    mainContent.classList.add('hidden');
+                    successModal.classList.remove('hidden');
+                }
+                
+                submitButton.textContent = 'Send Message';
+                submitButton.disabled = false;
+            });
+
+            closeModalBtn.addEventListener('click', () => {
+                successModal.classList.add('hidden');
+                mainContent.classList.remove('hidden');
+                showStep(0);
+            });
+            
+            document.querySelector('button[type="reset"]').addEventListener('click', () => {
+                setTimeout(() => {
+                    ageInput.value = '';
+                    feeInput.value = '0';
+                    uniqueIdInput.value = '';
+                    Object.values(checkmarks).forEach(checkmark => checkmark.classList.add('hidden'));
+                    showStep(0);
+                }, 10);
+            });
+
+            // --- Scroll to top button logic ---
+            const scrollToTopBtn = document.getElementById('scrollToTopBtn');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 300) {
+                    scrollToTopBtn.classList.add('visible');
+                } else {
+                    scrollToTopBtn.classList.remove('visible');
+                }
+            });
+
+            scrollToTopBtn.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            // --- Intersection Observer for animations ---
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-in');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.2 });
+
+            document.querySelectorAll('section').forEach(section => {
+                observer.observe(section);
+            });
+            
+            showStep(0);
+            
+        });
+
+        // --- Toggle Content for Footer and FAQ Sections
+        function toggleContent(id) {
+            const content = document.getElementById(id);
+            const button = content.previousElementSibling;
+            const plusIcon = button.querySelector('span:last-child');
+
+            content.classList.toggle('hidden');
+            
+            // Update ARIA attribute for accessibility
+            const isExpanded = !content.classList.contains('hidden');
+            button.setAttribute('aria-expanded', isExpanded); 
+
+            if (isExpanded) {
+                plusIcon.textContent = '-';
+            } else {
+                plusIcon.textContent = '+';
+            }
+        }
+    </script>
+</body>
+</html>
